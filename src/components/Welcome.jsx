@@ -1,49 +1,30 @@
 import Lottie from 'lottie-react';
 import welcomeAnim from '../assets/Welcome.json';
 
-export default function Welcome() {
+function Welcome() {
   return (
-    <div className="bg-[#cddde3] w-full max-h-[45vh] py-4 px-6 md:px-20 flex items-center justify-between gap-6">
-      
-      {/* Left: Image Grid with Custom Corners */}
-      <div className="grid grid-cols-2 gap-4">
-        <img
-          src="https://images.unsplash.com/photo-1506744038136-46273834b3fb"
-          alt="1"
-          className="w-28 h-28 object-cover rounded-tl-[60px]"
-        />
-        <img
-          src="https://images.unsplash.com/photo-1506744038136-46273834b3fb"
-          alt="2"
-          className="w-28 h-28 object-cover rounded-tr-[60px]"
-        />
-        <img
-          src="https://images.unsplash.com/photo-1518837695005-2083093ee35b"
-          alt="3"
-          className="w-28 h-28 object-cover rounded-bl-[60px]"
-        />
-        <img
-          src="https://images.unsplash.com/photo-1501785888041-af3ef285b470"
-          alt="4"
-          className="w-28 h-28 object-cover rounded-br-[60px]!"
-        />
+    <div className="w-full h-screen bg-gradient-to-r from-[#cbe3ff] to-[#8bb5f9] flex flex-col md:flex-row items-center justify-between gap-10 p-6 md:p-12 rounded-3xl shadow-lg">
+
+      {/* Left Section: Text */}
+      <div className="flex-1 text-center md:text-left space-y-4">
+        <p className="text-gray-700 text-xl md:text-2xl font-semibold tracking-wide">
+          स्वागतं-कुरुत
+        </p>
+        <p className="text-4xl md:text-5xl font-extrabold bg-gradient-to-r from-purple-600 via-indigo-500 to-purple-600 text-transparent bg-clip-text leading-tight">
+          यत् भावो
+        </p>
+        <p className="text-4xl md:text-5xl font-extrabold bg-gradient-to-r from-purple-600 via-indigo-500 to-purple-600 text-transparent bg-clip-text leading-tight">
+          तत् भवति।
+        </p>
+        <hr className="w-28 border-t-2 border-indigo-500 mx-auto md:mx-0 mt-2" />
       </div>
 
-      {/* Center: Title and Text */}
-      <div className="flex flex-col items-center text-center px-4">
-        <h1 className="text-3xl md:text-4xl font-extrabold text-black mb-1">ADHYAAY</h1>
-        <p className="text-gray-800 text-base md:text-lg font-medium mb-1">स्वागतं-कुरुत</p>
-        <div className="text-purple-700 text-lg md:text-xl font-semibold space-y-1 mb-2 leading-snug">
-          <p>यत् भावो</p>
-          <p>तत् भवति।</p>
-        </div>
-        <hr className="w-20 border-t border-gray-400 mt-1" />
-      </div>
-
-      {/* Right: Lottie Animation */}
-      <div className="h-[180px] md:h-[200px] aspect-auto">
-        <Lottie animationData={welcomeAnim} loop={true} />
+      {/* Right Section: Lottie */}
+      <div className="flex-1 flex justify-center items-center h-full">
+        <Lottie animationData={welcomeAnim} loop={true} className="w-full h-full" />
       </div>
     </div>
   );
 }
+
+export default Welcome;

@@ -3,7 +3,7 @@ import welcomeAnim from '../assets/Welcome.json';
 
 function Welcome() {
   return (
-    <div className="w-full h-screen bg-gradient-to-r from-[#cbe3ff] to-[#8bb5f9] flex flex-col md:flex-row items-center justify-between gap-10 p-6 md:p-12 rounded-3xl shadow-lg">
+    <div className="w-full h-screen bg-blue-200 flex flex-col md:flex-row items-center justify-between gap-10 p-6 md:p-12 rounded-3xl shadow-lg">
 
       {/* Left Section: Text */}
       <div className="flex-1 text-center md:text-left space-y-4">

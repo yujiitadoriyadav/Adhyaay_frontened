@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { Menu, X } from 'lucide-react';
-import logo from '../assets/logo.png'; // Adjust path based on where you save the image
+import logo from '../assets/logo.png';
 
 export default function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
@@ -8,7 +8,7 @@ export default function Navbar() {
   const navItems = [
     { name: 'Home', href: '#home' },
     { name: 'About', href: '#about' },
-    { name: 'Counsellor', href: '#counsellor' },
+    { name: 'Events', href: '#counsellor' },
     { name: 'Services', href: '#services' },
     { name: 'Contact', href: '#contact' },
   ];
@@ -25,17 +25,20 @@ export default function Navbar() {
         {/* Navigation Links */}
         <ul className="hidden md:flex gap-8 text-gray-800 font-medium">
           {navItems.map((item) => (
-            <li key={item.name}>
+            <li key={item.name} className="relative group cursor-pointer">
               <a
                 href={item.href}
-                className="relative group transition-all duration-300 hover:text-blue-600"
+                className="relative inline-block transition-colors duration-300 group-hover:text-blue-600"
               >
                 {item.name}
-                <span className="absolute left-0 -bottom-1 h-0.5 w-0 bg-blue-600 group-hover:w-full transition-all duration-300 ease-in-out"></span>
+                <span
+                  className="absolute left-0 bottom-0 h-0.5 w-0 bg-blue-600 transition-all duration-300 ease-in-out group-hover:w-full"
+                />
               </a>
             </li>
           ))}
         </ul>
+
 
         {/* Auth Buttons */}
         <div className="hidden md:flex gap-4">

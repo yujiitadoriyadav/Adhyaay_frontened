@@ -3,7 +3,8 @@ import meditationAnim from '../assets/meditation.json'; // adjust path as needed
 
 export default function AboutUs() {
   return (
-    <div className="bg-gradient-to-r from-[#cbe3ff] to-[#8bb5f9] rounded-3xl p-6 md:p-12 flex flex-col md:flex-row items-center justify-between gap-10 shadow-lg">
+    <div className="bg-gradient-to-r from-sky-200 via-sky-400 to-blue-500
+ rounded-3xl p-6 md:p-12 flex flex-col md:flex-row items-center justify-between gap-10 shadow-lg">
       
       {/* Left Section */}
       <div className="flex-1 space-y-5">

@@ -13,23 +13,15 @@
 
         {/* Right Section: Text Content */}
         <div className="flex-1 text-gray-800 space-y-4">
-          <h2 className="text-4xl md:text-5xl font-extrabold text-blue-700">
+          <h2 className="text-4xl md:text-5xl font-extrabold text-blue-700 mt-0 md:mt-[-20px]">
             Talk to Counsellor
           </h2>
 
-          <p className="text-base leading-relaxed">
-            Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod
-            tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim
-            veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea
-            commodo consequat. Duis aute irure dolor in reprehenderit in voluptate
-            velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat
-            cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est
-            laborum.
+          <p className="text-bold leading-relaxed">
+            There are times when you might need more than a friendly chat, and that's okay. We have trained counsellors available for one-on-one and group counselling sessions. They're here to offer professional support when you need it.
           </p>
-          <p className="text-base leading-relaxed">
-            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut tristique
-            tellus facilisis ante tristique, scelerisque sagittis arcu imperdiet. In id
-            volutpat ante.
+          <p className="text-bold leading-relaxed">
+            Remember, seeking help is a sign of strength, not weakness. Everyone encounters challenges in life, and getting support can make a huge difference in how you cope and grow. Our counsellors are trained to guide you through difficult emotions and help you develop healthy coping strategies.
           </p>
           <button className="bg-blue-900 text-white font-semibold px-6 py-2 rounded-lg transform transition-transform duration-300 hover:scale-105">
           Know more..

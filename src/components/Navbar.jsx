@@ -9,7 +9,7 @@ export default function Navbar() {
     { name: 'Home', href: '#home' },
     { name: 'About', href: '#about' },
     { name: 'Events', href: '#counsellor' },
-    { name: 'Services', href: '#services' },
+    { name: 'Services', href: '/counsellor-info' },
     { name: 'Contact', href: '#contact' },
   ];
 
